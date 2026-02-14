@@ -1,0 +1,270 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+[plugin @laravel/vite-plugin-wayfinder] Types generated for actions, routes, form variants
+transforming...
+[32m✓[39m 3157 modules transformed.
+node.exe : 
+[31m✗[39m Build 
+failed in 6.19s
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([31m✗[39   
+ m Build failed in    
+ 6.19s:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+[31merror during 
+build:
+[31mresources/js/layo
+uts/auth/auth-simple-l
+ayout.tsx (4:9): 
+"home" is not 
+exported by "resources
+/js/routes/index.ts", 
+imported by "resources
+/js/layouts/auth/auth-
+simple-layout.tsx".[3
+1m
+file: [36mD:/RSyahbud
+in/Kerjaan/admin-multi
+tenant/resources/js/la
+youts/auth/auth-simple
+-layout.tsx:4:9[31m
+[33m
+2: import AppLogoIcon 
+from '@/components/app
+-logo-icon';
+3: import type { 
+AuthLayoutProps } 
+from '@/types';
+4: import { home } 
+from '@/routes';
+            ^
+5: 
+6: export default 
+function 
+AuthSimpleLayout({
+[31m
+    at getRollupError 
+(file:///D:/RSyahbudin
+/Kerjaan/admin-multite
+nant/node_modules/roll
+up/dist/es/shared/pars
+eAst.js:402:41)
+    at error (file:///
+D:/RSyahbudin/Kerjaan/
+admin-multitenant/node
+_modules/rollup/dist/e
+s/shared/parseAst.js:3
+98:42)
+    at Module.error (f
+ile:///D:/RSyahbudin/K
+erjaan/admin-multitena
+nt/node_modules/rollup
+/dist/es/shared/node-e
+ntry.js:17040:16)
+    at 
+Module.traceVariable (
+file:///D:/RSyahbudin/
+Kerjaan/admin-multiten
+ant/node_modules/rollu
+p/dist/es/shared/node-
+entry.js:17452:29)
+    at ModuleScope.fin
+dVariable (file:///D:/
+RSyahbudin/Kerjaan/adm
+in-multitenant/node_mo
+dules/rollup/dist/es/s
+hared/node-entry.js:15
+070:39)
+    at FunctionScope.f
+indVariable (file:///D
+:/RSyahbudin/Kerjaan/a
+dmin-multitenant/node_
+modules/rollup/dist/es
+/shared/node-entry.js:
+5673:38)
+    at FunctionBodySco
+pe.findVariable (file:
+///D:/RSyahbudin/Kerja
+an/admin-multitenant/n
+ode_modules/rollup/dis
+t/es/shared/node-entry
+.js:5673:38)
+    at TrackingScope.f
+indVariable (file:///D
+:/RSyahbudin/Kerjaan/a
+dmin-multitenant/node_
+modules/rollup/dist/es
+/shared/node-entry.js:
+5673:38)
+    at BlockScope.find
+Variable (file:///D:/R
+Syahbudin/Kerjaan/admi
+n-multitenant/node_mod
+ules/rollup/dist/es/sh
+ared/node-entry.js:567
+3:38)
+    at 
+Identifier.bind (file:
+///D:/RSyahbudin/Kerja
+an/admin-multitenant/n
+ode_modules/rollup/dis
+t/es/shared/node-entry
+.js:5447:40)
+    at 
+CallExpression.bind (f
+ile:///D:/RSyahbudin/K
+erjaan/admin-multitena
+nt/node_modules/rollup
+/dist/es/shared/node-e
+ntry.js:2829:23)
+    at 
+CallExpression.bind (f
+ile:///D:/RSyahbudin/K
+erjaan/admin-multitena
+nt/node_modules/rollup
+/dist/es/shared/node-e
+ntry.js:12179:15)
+    at AssignmentExpre
+ssion.bind (file:///D:
+/RSyahbudin/Kerjaan/ad
+min-multitenant/node_m
+odules/rollup/dist/es/
+shared/node-entry.js:2
+829:23)
+    at ExpressionState
+ment.bind (file:///D:/
+RSyahbudin/Kerjaan/adm
+in-multitenant/node_mo
+dules/rollup/dist/es/s
+hared/node-entry.js:28
+29:23)
+    at 
+BlockStatement.bind (f
+ile:///D:/RSyahbudin/K
+erjaan/admin-multitena
+nt/node_modules/rollup
+/dist/es/shared/node-e
+ntry.js:2825:28)
+    at 
+IfStatement.bind (file
+:///D:/RSyahbudin/Kerj
+aan/admin-multitenant/
+node_modules/rollup/di
+st/es/shared/node-entr
+y.js:2829:23)
+    at 
+BlockStatement.bind (f
+ile:///D:/RSyahbudin/K
+erjaan/admin-multitena
+nt/node_modules/rollup
+/dist/es/shared/node-e
+ntry.js:2825:28)
+    at FunctionDeclara
+tion.bind (file:///D:/
+RSyahbudin/Kerjaan/adm
+in-multitenant/node_mo
+dules/rollup/dist/es/s
+hared/node-entry.js:28
+29:23)
+    at ExportDefaultDe
+claration.bind (file:/
+//D:/RSyahbudin/Kerjaa
+n/admin-multitenant/no
+de_modules/rollup/dist
+/es/shared/node-entry.
+js:2829:23)
+    at ExportDefaultDe
+claration.bind (file:/
+//D:/RSyahbudin/Kerjaa
+n/admin-multitenant/no
+de_modules/rollup/dist
+/es/shared/node-entry.
+js:6939:15)
+    at Program.bind (f
+ile:///D:/RSyahbudin/K
+erjaan/admin-multitena
+nt/node_modules/rollup
+/dist/es/shared/node-e
+ntry.js:2825:28)
+    at 
+Module.bindReferences 
+(file:///D:/RSyahbudin
+/Kerjaan/admin-multite
+nant/node_modules/roll
+up/dist/es/shared/node
+-entry.js:17019:18)
+    at Graph.sortAndBi
+ndModules (file:///D:/
+RSyahbudin/Kerjaan/adm
+in-multitenant/node_mo
+dules/rollup/dist/es/s
+hared/node-entry.js:22
+843:20)
+    at Graph.build (fi
+le:///D:/RSyahbudin/Ke
+rjaan/admin-multitenan
+t/node_modules/rollup/
+dist/es/shared/node-en
+try.js:22741:14)
+    at async file:///D
+:/RSyahbudin/Kerjaan/a
+dmin-multitenant/node_
+modules/rollup/dist/es
+/shared/node-entry.js:
+23432:13
+    at async catchUnfi
+nishedHookActions (fil
+e:///D:/RSyahbudin/Ker
+jaan/admin-multitenant
+/node_modules/rollup/d
+ist/es/shared/node-ent
+ry.js:22902:16)
+    at async 
+rollupInternal (file:/
+//D:/RSyahbudin/Kerjaa
+n/admin-multitenant/no
+de_modules/rollup/dist
+/es/shared/node-entry.
+js:23427:5)
+    at async 
+buildEnvironment (file
+:///D:/RSyahbudin/Kerj
+aan/admin-multitenant/
+node_modules/vite/dist
+/node/chunks/config.js
+:33541:12)
+    at async 
+Object.build (file:///
+D:/RSyahbudin/Kerjaan/
+admin-multitenant/node
+_modules/vite/dist/nod
+e/chunks/config.js:339
+00:19)
+    at async 
+Object.buildApp (file:
+///D:/RSyahbudin/Kerja
+an/admin-multitenant/n
+ode_modules/vite/dist/
+node/chunks/config.js:
+33897:153)
+    at async 
+CAC.<anonymous> (file:
+///D:/RSyahbudin/Kerja
+an/admin-multitenant/n
+ode_modules/vite/dist/
+node/cli.js:629:3)[39
+m

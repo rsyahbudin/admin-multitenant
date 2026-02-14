@@ -1,4 +1,4 @@
-import { Form, Head } from '@inertiajs/react';
+import { Form, Head, usePage } from '@inertiajs/react';
 import InputError from '@/components/input-error';
 import TextLink from '@/components/text-link';
 import { Button } from '@/components/ui/button';
@@ -22,6 +22,10 @@ export default function Login({
     canResetPassword,
     canRegister,
 }: Props) {
+    const { url } = usePage();
+    const query = new URLSearchParams(url.split('?')[1]);
+    const tenant = query.get('tenant') || undefined;
+
     return (
         <AuthLayout
             title="Log in to your account"
@@ -30,7 +34,7 @@ export default function Login({
             <Head title="Log in" />
 
             <Form
-                {...store.form()}
+                {...store.form({ query: { tenant } })}
                 resetOnSuccess={['password']}
                 className="flex flex-col gap-6"
             >
@@ -57,7 +61,9 @@ export default function Login({
                                     <Label htmlFor="password">Password</Label>
                                     {canResetPassword && (
                                         <TextLink
-                                            href={request()}
+                                            href={request({
+                                                query: { tenant },
+                                            })}
                                             className="ml-auto text-sm"
                                             tabIndex={5}
                                         >
@@ -101,7 +107,10 @@ export default function Login({
                         {canRegister && (
                             <div className="text-center text-sm text-muted-foreground">
                                 Don't have an account?{' '}
-                                <TextLink href={register()} tabIndex={5}>
+                                <TextLink
+                                    href={register({ query: { tenant } })}
+                                    tabIndex={5}
+                                >
                                     Sign up
                                 </TextLink>
                             </div>

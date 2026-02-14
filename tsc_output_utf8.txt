@@ -1,0 +1,5 @@
+﻿resources/js/layouts/auth/auth-card-layout.tsx(11,10): error TS2305: Module '"@/routes"' has no exported member 'home'.
+resources/js/layouts/auth/auth-simple-layout.tsx(4,10): error TS2305: Module '"@/routes"' has no exported member 'home'.
+resources/js/layouts/auth/auth-split-layout.tsx(4,10): error TS2305: Module '"@/routes"' has no exported member 'home'.
+resources/js/pages/public/show.tsx(17,54): error TS2344: Type 'ShowPageProps' does not satisfy the constraint 'PageProps'.
+  Index signature for type 'string' is missing in type 'ShowPageProps'.

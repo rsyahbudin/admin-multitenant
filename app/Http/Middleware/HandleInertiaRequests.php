@@ -2,6 +2,7 @@
 
 namespace App\Http\Middleware;
 
+use App\Services\WhatsAppService;
 use Illuminate\Http\Request;
 use Inertia\Middleware;
 
@@ -35,6 +36,9 @@ class HandleInertiaRequests extends Middleware
      */
     public function share(Request $request): array
     {
+        $client = app('currentClient');
+        $clientSettings = $client ? $client->settingsArray() : [];
+
         return [
             ...parent::share($request),
             'name' => config('app.name'),
@@ -42,6 +46,13 @@ class HandleInertiaRequests extends Middleware
                 'user' => $request->user(),
             ],
             'sidebarOpen' => ! $request->hasCookie('sidebar_state') || $request->cookie('sidebar_state') === 'true',
+            'currentClient' => $client ? [
+                'id' => $client->id,
+                'name' => $client->name,
+                'domain' => $client->domain,
+            ] : null,
+            'clientSettings' => $clientSettings,
+            'whatsappUrl' => $client ? WhatsAppService::generateFromClient($client) : null,
         ];
     }
 }

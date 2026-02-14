@@ -15,7 +15,11 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        // Register a default null binding for currentClient.
+        // The ResolveTenant middleware will override this with the actual client.
+        $this->app->singleton('currentClient', function () {
+            return null;
+        });
     }
 
     /**
